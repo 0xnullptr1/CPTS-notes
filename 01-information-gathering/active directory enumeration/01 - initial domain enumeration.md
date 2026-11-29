@@ -33,6 +33,7 @@ sudo responder -I tun0
 ```
 
 Poison LLMNR, NBT-NS, and MDNS queries on the interface to capture NTLMv2 hashes from hosts attempting name resolution. Run during business hours to maximize capture volume.
+Files are saved under:` /usr/share/responder/logs/`
 
 >**Inveigh:**
 
