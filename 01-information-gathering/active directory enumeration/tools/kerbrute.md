@@ -19,3 +19,17 @@ Discovers valid usernames by analyzing Kerberos pre-authentication error codes. 
 Tests a single password across many accounts while avoiding lockouts.
 
 ## Brute Force User
+
+```bash
+./kerbrute bruteuser -d domain.local passwords.txt admin
+```
+
+Attempts multiple passwords against a single user account.
+
+## Full Brute Force
+
+```bash
+./kerbrute bruteforce -d domain.local combos.txt
+```
+
+Combines usernames and passwords in a comprehensive attack.
