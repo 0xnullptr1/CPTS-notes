@@ -26,6 +26,12 @@ ffuf -w /usr/share/seclists/Discovery/Web-Content/DirBuster-2007_directory-list-
 
 Fuzzes file extensions (e.g., index.php, index.html).
 
+```bash
+gobuster dir -u http://<target>:<port> -w /usr/share/seclists/Discovery/Web-Content/DirBuster-2007_directory-list-2.3-small.txt -x php,html,txt,bak,zip
+```
+
+Discovers directories and files by appending each extension to every word. The `-x` flag takes a comma-separated list of extensions.
+
 ---
 ## Page Fuzzing
 
