@@ -19,7 +19,7 @@
 
 **Password Spraying/Cracking**
 
-- /usr/share/wordlists/rockyou.txt (unchanged — already the default Kali path)
+- /usr/share/wordlists/rockyou.txt
 
 **Usernames**
 
