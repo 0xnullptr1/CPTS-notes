@@ -26,7 +26,7 @@ Work through these in order. Password spraying is the last resort and can lock a
 
 - Find ASREPRoastable users from the user list.
 - Find Kerberoastable users from the user list.
-- Run Responder to catch NTLMv2 hashes during active hours.
+- Run Responder or Inveigh.ps1 to catch NTLMv2 hashes during active hours.
 - Use SMB null authentication to spider shares for credentials.
 - Compromise a domain-connected host to `SYSTEM`/`root` to obtain a machine account for further enumeration.
 - As a last resort, password spray with the user list using common patterns and previously found passwords.
