@@ -63,8 +63,6 @@ ldapsearch -H ldap://10.10.11.20:389 -x -b "dc=corp,dc=local" "(objectclass=*)"
 
 Authenticated version with discovered/valid credentials:
 
-bash
-
 ```bash
 ldapsearch -H ldap://10.10.11.20:389 -D "cn=jdoe,dc=corp,dc=local" -w Passw0rd123 -b "dc=corp,dc=local" "(objectclass=*)"
 ```
