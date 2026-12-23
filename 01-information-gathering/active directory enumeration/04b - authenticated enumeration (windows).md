@@ -79,37 +79,37 @@ Enumerate domain trusts for the current domain. Use `Get-ForestTrust` for forest
 ---
 ## PowerView Commands
 
-|Command|Description|
-|---|---|
-|`Export-PowerViewCSV`|Appends results to a CSV file.|
-|`ConvertTo-SID`|Converts a user or group name to its SID.|
-|`Get-DomainSPNTicket`|Requests the Kerberos ticket for a specified SPN.|
-|`Get-Domain`|Returns the AD object for the current or specified domain.|
-|`Get-DomainController`|Returns domain controllers for the target domain.|
-|`Get-DomainUser`|Returns all users or specific user objects in AD.|
-|`Get-DomainComputer`|Returns all computers or specific computer objects in AD.|
-|`Get-DomainGroup`|Returns all groups or specific group objects in AD.|
-|`Get-DomainOU`|Searches for all or specific OU objects in AD.|
-|`Find-InterestingDomainAcl`|Finds object ACLs with modification rights set to non-built-in objects.|
-|`Get-DomainGroupMember`|Returns the members of a specific domain group.|
-|`Get-DomainFileServer`|Returns servers likely functioning as file servers.|
-|`Get-DomainDFSShare`|Returns all distributed file systems for the domain.|
-|`Get-DomainGPO`|Returns all GPOs or specific GPO objects in AD.|
-|`Get-DomainPolicy`|Returns the default domain policy or DC policy.|
-|`Get-NetLocalGroup`|Enumerates local groups on a local or remote machine.|
-|`Get-NetLocalGroupMember`|Enumerates members of a specific local group.|
-|`Get-NetShare`|Returns open shares on a local or remote machine.|
-|`Get-NetSession`|Returns session information for a machine.|
-|`Test-AdminAccess`|Tests if the current user has administrative access to a machine.|
-|`Find-DomainUserLocation`|Finds machines where specific users are logged in.|
-|`Find-DomainShare`|Finds reachable shares on domain machines.|
-|`Find-InterestingDomainShareFile`|Searches for files matching criteria on readable shares.|
-|`Find-LocalAdminAccess`|Finds machines where the current user has local admin access.|
-|`Get-DomainTrust`|Returns domain trusts for the current or specified domain.|
-|`Get-ForestTrust`|Returns all forest trusts for the current or specified forest.|
-|`Get-DomainForeignUser`|Enumerates users in groups outside of the user's domain.|
-|`Get-DomainForeignGroupMember`|Enumerates groups with users outside of the group's domain.|
-|`Get-DomainTrustMapping`|Enumerates all trusts for the current domain and any others seen.|
+| Command                           | Description                                                             |
+| --------------------------------- | ----------------------------------------------------------------------- |
+| `Export-PowerViewCSV`             | Appends results to a CSV file.                                          |
+| `ConvertTo-SID`                   | Converts a user or group name to its SID.                               |
+| `Get-DomainSPNTicket`             | Requests the Kerberos ticket for a specified SPN.                       |
+| `Get-Domain`                      | Returns the AD object for the current or specified domain.              |
+| `Get-DomainController`            | Returns domain controllers for the target domain.                       |
+| `Get-DomainUser`                  | Returns all users or specific user objects in AD.                       |
+| `Get-DomainComputer`              | Returns all computers or specific computer objects in AD.               |
+| `Get-DomainGroup`                 | Returns all groups or specific group objects in AD.                     |
+| `Get-DomainOU`                    | Searches for all or specific OU objects in AD.                          |
+| `Find-InterestingDomainAcl`       | Finds object ACLs with modification rights set to non-built-in objects. |
+| `Get-DomainGroupMember`           | Returns the members of a specific domain group.                         |
+| `Get-DomainFileServer`            | Returns servers likely functioning as file servers.                     |
+| `Get-DomainDFSShare`              | Returns all distributed file systems for the domain.                    |
+| `Get-DomainGPO`                   | Returns all GPOs or specific GPO objects in AD.                         |
+| `Get-DomainPolicy`                | Returns the default domain policy or DC policy.                         |
+| `Get-NetLocalGroup`               | Enumerates local groups on a local or remote machine.                   |
+| `Get-NetLocalGroupMember`         | Enumerates members of a specific local group.                           |
+| `Get-NetShare`                    | Returns open shares on a local or remote machine.                       |
+| `Get-NetSession`                  | Returns session information for a machine.                              |
+| `Test-AdminAccess`                | Tests if the current user has administrative access to a machine.       |
+| `Find-DomainUserLocation`         | Finds machines where specific users are logged in.                      |
+| `Find-DomainShare`                | Finds reachable shares on domain machines.                              |
+| `Find-InterestingDomainShareFile` | Searches for files matching criteria on readable shares.                |
+| `Find-LocalAdminAccess`           | Finds machines where the current user has local admin access.           |
+| `Get-DomainTrust`                 | Returns domain trusts for the current or specified domain.              |
+| `Get-ForestTrust`                 | Returns all forest trusts for the current or specified forest.          |
+| `Get-DomainForeignUser`           | Enumerates users in groups outside of the user's domain.                |
+| `Get-DomainForeignGroupMember`    | Enumerates groups with users outside of the group's domain.             |
+| `Get-DomainTrustMapping`          | Enumerates all trusts for the current domain and any others seen.       |
 
 ---
 ## SharpView
