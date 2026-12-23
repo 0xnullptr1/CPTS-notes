@@ -248,7 +248,7 @@ bloodyAD --host <DC_IP> -d <domain> -u '<username>' -p '<password>' get object '
 Search for deleted objects where you still have permissions:
 
 ```bash
-bloodyAD --host <DC_IP> -d <domain> -u '<username>' -p '<password>' get writable --include-del
+bloodyAD --host <DC_IP> -d <domain> -u '<username>' -p '<password>' get search -c '1.2.840.113556.1.4.2064' --filter '(isDeleted=TRUE)' --attr name,distinguishedName,objectSid,description,memberOf,userAccountControl,adminCount
 ```
 
 ***
